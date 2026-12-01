@@ -1,1 +1,23 @@
-[]
+[
+  {
+    "source": "KAPITAL 공홈",
+    "name": "裏毛 ZIP UP GYMパーカー",
+    "price": "¥33,880",
+    "link": "https://www.kapital-webshop.jp/item/EK1881LC.html",
+    "img": "https://www.kapital-webshop.jp/client_info/KAPITAL/itemimage/EK1881LC/K2503LC110_1.jpg"
+  },
+  {
+    "source": "KAPITAL 공홈",
+    "name": "フレンチクロスリネン KESAマフラー（風呂敷刺繍）",
+    "price": "¥16,280",
+    "link": "https://www.kapital-webshop.jp/item/K2609XM511.html",
+    "img": "https://www.kapital-webshop.jp/client_info/KAPITAL/itemimage/K2609XM511/K2609XM511_IDG.jpg"
+  },
+  {
+    "source": "KAPITAL 공홈",
+    "name": "8ozデニム FOLK-DOJO刺繍 KESAマフラー",
+    "price": "¥15,180",
+    "link": "https://www.kapital-webshop.jp/item/K2610XM519.html",
+    "img": "https://www.kapital-webshop.jp/client_info/KAPITAL/itemimage/K2610XM519/K2610XM519_CHU.jpg"
+  }
+]
