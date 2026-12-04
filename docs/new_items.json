@@ -1,1 +1,23 @@
-[]
+[
+  {
+    "source": "KAPITAL 공홈",
+    "name": "ツイルエイジングウール 1ST JKT",
+    "price": "¥55,880",
+    "link": "https://www.kapital-webshop.jp/item/EK1839LJ.html",
+    "img": "https://www.kapital-webshop.jp/client_info/KAPITAL/itemimage/EK1839LJ/EK1839LJ_1.jpg"
+  },
+  {
+    "source": "KAPITAL 공홈",
+    "name": "あみぐるみ(POPEYE)",
+    "price": "¥31,680",
+    "link": "https://www.kapital-webshop.jp/item/K2610XG533.html",
+    "img": "https://www.kapital-webshop.jp/client_info/KAPITAL/itemimage/K2610XG533/K2610XG533_COLss.jpg"
+  },
+  {
+    "source": "KAPITAL 공홈",
+    "name": "別珍 リバーシブルKESAスカマフラー",
+    "price": "¥20,680",
+    "link": "https://www.kapital-webshop.jp/item/K2611XM534.html",
+    "img": "https://www.kapital-webshop.jp/client_info/KAPITAL/itemimage/K2611XM534/K2611XM534_BLK.jpg"
+  }
+]
