@@ -59,5 +59,10 @@
     "label": "Slippers",
     "first_seen": "20261107",
     "seen_at": "2026-11-07 03:01 KST"
+  },
+  "/silichrome": {
+    "label": "Silichrome",
+    "first_seen": "20261215",
+    "seen_at": "2026-12-15 03:01 KST"
   }
 }
