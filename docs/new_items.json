@@ -1,1 +1,16 @@
-[]
+[
+  {
+    "source": "SE7EN",
+    "name": "상품 4529",
+    "price": "-",
+    "link": "https://se7en.jp/products/detail/4529",
+    "img": "https://se7en.jp/html/upload/save_image/1223125403_6b2b45db6b5cf.jpg"
+  },
+  {
+    "source": "SE7EN",
+    "name": "상품 4528",
+    "price": "-",
+    "link": "https://se7en.jp/products/detail/4528",
+    "img": "https://se7en.jp/html/upload/save_image/1223123928_6b2b42708e53c.jpg"
+  }
+]
